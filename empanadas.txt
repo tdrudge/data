@@ -1,0 +1,193 @@
+# ─────────────────────────────────────────────────────────────
+# EMPANADAS DATA FILE
+#
+# Normally edited through the admin page (lock icon on the empanadas page).
+# If you edit it there, comments on individual entries are not kept; this header is.
+#
+# One entry per block. Separate entries with a line of three dashes (---).
+# Each line is  Field: value   (field names are not case-sensitive).
+# Lines starting with # are comments. Blank lines are ignored.
+# A line that does not start with "Field:" continues the previous field.
+#
+# Fields:
+#   Name         (required) e.g. Empanada Gallega
+#   Country      (required) English name, e.g. Spain. Several: "Chile, Argentina"
+#   Region       optional   city / province / area within the country
+#   Location     optional   map position as "latitude, longitude", e.g. 42.9, -8.0
+#                           (default: the middle of the country; several entries
+#                           in one country are fanned out around it)
+#   Dough        optional   wheat, corn, yuca, plantain, ...
+#   Filling      optional
+#   Cooking      optional   baked, fried, ...
+#   Shape        optional   shape and size
+#   Description  optional   a sentence or two
+#   Image        optional   file name or URL
+#   Source       optional   URL
+# ─────────────────────────────────────────────────────────────
+
+Name: Empanada Gallega
+Country: Spain
+Region: Galicia
+Location: 42.9, -8.0
+Dough: Wheat (often with corn flour), yeasted
+Filling: Tuna, or cod with raisins, in sofrito of onion, pepper and tomato
+Cooking: Baked
+Shape: Large round or rectangular pie, sliced into squares
+Description: Galicia's pie-style empanada, sold by the slice. The name comes
+  from "empanar", to wrap in bread.
+
+---
+Name: Empanada Criolla (Salteña-style)
+Country: Argentina
+Region: Salta, Tucumán
+Location: -24.8, -65.4
+Dough: Wheat, lard
+Filling: Hand-cut beef, onion, cumin, hard-boiled egg, olive
+Cooking: Baked or fried
+Shape: Half-moon with a braided (repulgue) edge, palm-sized
+Description: The repulgue pattern often identifies the filling. Tucumán
+  versions are famous for their juicy filling.
+
+---
+Name: Empanada de Pino
+Country: Chile
+Dough: Wheat, lard
+Filling: Minced beef, onion, raisin, olive, hard-boiled egg
+Cooking: Baked
+Shape: Large half-moon
+Description: Chile's national empanada, a staple of the September independence festivities.
+
+---
+Name: Empanada Vallecaucana
+Country: Colombia
+Region: Valle del Cauca
+Location: 3.45, -76.5
+Dough: Corn
+Filling: Potato and beef or chicken, hogao
+Cooking: Fried
+Shape: Small half-moon
+Description: Eaten with ají, a fresh spicy sauce.
+
+---
+Name: Empanada Venezolana
+Country: Venezuela
+Dough: Pre-cooked corn flour
+Filling: White cheese, shredded beef, or chicken
+Cooking: Fried
+Shape: Half-moon
+Description: Sold at breakfast stands, and often filled with white cheese.
+
+---
+Name: Salteña
+Country: Bolivia
+Region: Potosí, Sucre
+Location: -19.0, -65.3
+Dough: Wheat, slightly sweet
+Filling: Juicy stew of beef or chicken with peas, potato and gelatin-set broth
+Cooking: Baked
+Shape: Teardrop with a thick braided top
+Description: Eaten upright, and usually at mid-morning. The filling is a soupy stew.
+
+---
+Name: Empanada de Verde
+Country: Ecuador
+Dough: Green plantain
+Filling: Cheese
+Cooking: Fried
+Shape: Half-moon
+Description: A gluten-free plantain-dough version.
+
+---
+Name: Empada
+Country: Brazil
+Dough: Crumbly wheat shortcrust
+Filling: Chicken with hearts of palm, shrimp, or cheese
+Cooking: Baked
+Shape: Small closed tart
+Description: A Brazilian relative of the empanada. Fried pastéis are a separate street-market favorite.
+
+---
+Name: Pastelillo / Empanadilla
+Country: Puerto Rico
+Dough: Wheat
+Filling: Ground beef, crab, cheese
+Cooking: Fried
+Shape: Half-moon
+Description: Often sold at roadside stands (kioskos) near the beach.
+
+---
+Name: Pastelito de Carne
+Country: Dominican Republic
+Dough: Wheat, or yuca (catibía)
+Filling: Ground beef, chicken, cheese
+Cooking: Fried
+Shape: Half-moon
+Description: The yuca-dough catibía is a distinctive regional variant.
+
+---
+Name: Empanada Mexicana
+Country: Mexico
+Dough: Wheat or corn masa
+Filling: Cheese, chicken tinga, or sweet fillings such as pumpkin or cajeta
+Cooking: Baked or fried
+Shape: Half-moon
+Description: Savory and sweet versions are both common.
+
+---
+Name: Empanadilla
+Country: Spain
+Region: Nationwide
+Dough: Wheat
+Filling: Tuna and tomato
+Cooking: Fried or baked
+Shape: Small half-moon
+Description: Bite-sized version served at bars and parties.
+
+---
+Name: Vigan Empanada
+Country: Philippines
+Region: Ilocos
+Location: 17.6, 120.4
+Dough: Rice flour, colored orange with annatto
+Filling: Green papaya, egg, longganisa sausage
+Cooking: Deep-fried
+Shape: Half-moon
+Description: A regional street food of northern Luzon.
+
+---
+Name: Pastizzi
+Country: Malta
+Dough: Flaky, layered pastry
+Filling: Ricotta, or mushy peas
+Cooking: Baked
+Shape: Diamond or round, layered
+Description: A cousin of the empanada eaten throughout the day.
+
+---
+Name: Samosa
+Country: India
+Dough: Wheat
+Filling: Spiced potato and peas
+Cooking: Fried
+Shape: Triangle or cone
+Description: A broader take on the handheld filled pastry.
+
+---
+Name: Cornish Pasty
+Country: United Kingdom
+Region: Cornwall
+Location: 50.3, -4.9
+Dough: Shortcrust
+Filling: Beef, potato, swede, onion
+Cooking: Baked
+Shape: Large half-moon, crimped along the side
+Description: Authentic Cornish pasties have protected geographical status.
+
+---
+Name: Pierogi
+Country: Poland
+Dough: Unleavened wheat
+Filling: Potato and cheese, sauerkraut, meat, fruit
+Cooking: Boiled, then sometimes pan-fried
+Shape: Half-moon
+Description: Boiled dumplings that belong to the same handheld dough-pocket family.
