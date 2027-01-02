@@ -298,3 +298,12 @@ Filling: Tomato sauce with local cheese; spinach, eggplant, onion and ricotta ve
 Cooking: Baked
 Shape: Flat rolled or folded rectangle of many layers, sliced to serve
 Description: A folded, layered Sicilian pie from the southeast of the island, sold by the slice in bakeries.
+
+---
+Name: Sambuss
+Country: Somalia
+Dough: Flour or phyllo dough
+Filling: Ground beef or lamb, onion, garlic, cilantro or parsley, green chili/jalapeño (optional), and spices such as cumin, coriander, cardamom, black pepper, or xawaash
+Cooking: Fried
+Shape: Triangular
+Description: Somali sambuus are crisp, triangular fried pastries—cousins to samosas—most often stuffed with savory spiced beef, lamb, or lentils and served hot for Ramadan, Eid, weddings, and everyday snacking
