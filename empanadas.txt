@@ -33,8 +33,7 @@ Dough: Wheat (often with corn flour), yeasted
 Filling: Tuna, or cod with raisins, in sofrito of onion, pepper and tomato
 Cooking: Baked
 Shape: Large round or rectangular pie, sliced into squares
-Description: Galicia's pie-style empanada, sold by the slice. The name comes
-  from "empanar", to wrap in bread.
+Description: Galicia's pie-style empanada, sold by the slice. The name comes from "empanar", to wrap in bread.
 
 ---
 Name: Empanada Criolla (Salteña-style)
@@ -45,8 +44,8 @@ Dough: Wheat, lard
 Filling: Hand-cut beef, onion, cumin, hard-boiled egg, olive
 Cooking: Baked or fried
 Shape: Half-moon with a braided (repulgue) edge, palm-sized
-Description: The repulgue pattern often identifies the filling. Tucumán
-  versions are famous for their juicy filling.
+Description: The repulgue pattern often identifies the filling. Tucumán versions are famous for their juicy filling.
+Image: images/empanada-criolla-salte-a-style-myei8lm9.jpg
 
 ---
 Name: Empanada de Pino
