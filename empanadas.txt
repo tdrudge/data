@@ -289,17 +289,6 @@ Shape: Crimped half-moon, palm-sized
 Description: Shaped by British pasties and Indian spices. Often eaten tucked into coco bread as a sandwich.
 
 ---
-Name: Arancini
-Country: Italy
-Region: Sicily (arancini in Catania, arancine in Palermo)
-Location: 37.5, 15.1
-Dough: No dough: saffron rice coated in breadcrumbs
-Filling: Meat ragu with peas and mozzarella, or butter, ham and cheese
-Cooking: Deep-fried
-Shape: Cone-shaped in Catania, round in Palermo, about the size of a fist
-Description: The name means "little oranges". A Sicilian street food, and a close cousin of the filled pockets on this map.
-
----
 Name: Scaccia
 Country: Italy
 Region: Ragusa and Modica, Sicily
