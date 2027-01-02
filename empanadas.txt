@@ -47,7 +47,7 @@ Cooking: Baked or fried
 Shape: Half-moon with a braided (repulgue) edge, palm-sized
 Description: The repulgue pattern often identifies the filling. Tucumán versions are famous for their juicy filling.
 Image: images/empanada-criolla-salte-a-style-myei8lm9.jpg
-Source: https://latimexmarket.com/blogs/recipes-stories/argentine-empanadas-recipe-la-saltena-discs?srsltid=AU8ASPiyFEKzy6PaSJa39ETB1s30rw0iIrM-3ijGc9-a9j7Zsa4pSD4i
+Recipe: https://latimexmarket.com/blogs/recipes-stories/argentine-empanadas-recipe-la-saltena-discs?srsltid=AU8ASPiyFEKzy6PaSJa39ETB1s30rw0iIrM-3ijGc9-a9j7Zsa4pSD4i
 
 ---
 Name: Empanada de Pino
