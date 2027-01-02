@@ -22,7 +22,8 @@
 #   Shape        optional   shape and size
 #   Description  optional   a sentence or two
 #   Image        optional   file name or URL
-#   Source       optional   URL
+#   Recipe       optional   link to a recipe (URL); shown as "Recipe" on the page
+#                           (older files that say "Source:" still work)
 # ─────────────────────────────────────────────────────────────
 
 Name: Empanada Gallega
