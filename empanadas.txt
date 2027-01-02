@@ -192,3 +192,120 @@ Filling: Potato and cheese, sauerkraut, meat, fruit
 Cooking: Boiled, then sometimes pan-fried
 Shape: Half-moon
 Description: Boiled dumplings that belong to the same handheld dough-pocket family.
+
+---
+Name: Steamed Dumplings (Zhengjiao)
+Country: China
+Region: Northern China
+Location: 34.3, 108.9
+Dough: Unleavened wheat flour and water
+Filling: Ground pork with napa cabbage or chives, ginger and scallion; shrimp and vegetarian versions are common
+Cooking: Steamed
+Shape: Pleated crescent, about 5 to 7 cm long
+Description: Eaten across China and a fixture of Lunar New Year. Usually dipped in black vinegar, soy sauce and chili oil.
+
+---
+Name: Pan-Fried Dumplings (Guotie)
+Country: China
+Region: Northern China
+Location: 39.1, 117.2
+Dough: Thin unleavened wheat dough
+Filling: Pork with cabbage or chives, ginger and scallion
+Cooking: Pan-fried, then steamed in the pan with a splash of water
+Shape: Elongated crescent with a flat, golden, crisp bottom
+Description: The name means "pot stick". Known as potstickers in much of the world.
+
+---
+Name: Xiao Long Bao (Soup Dumplings)
+Country: China
+Region: Shanghai and Jiangsu
+Location: 31.2, 121.5
+Dough: Thin wheat dough, unleavened or lightly leavened
+Filling: Pork with a gelatin-set broth that melts into soup as it steams (crab-and-pork is a classic variant)
+Cooking: Steamed in bamboo baskets
+Shape: Small round bun with a finely pleated top, about 5 cm across
+Description: Eaten carefully: nibble a hole, sip the soup, then eat the dumpling. Closely associated with Shanghai and the Nanxiang area.
+
+---
+Name: Hot Pocket
+Country: United States of America
+Region: Nationwide
+Dough: Wheat dough in a crisping sleeve
+Filling: Pepperoni, cheese and tomato sauce; ham and cheese; and many other flavors
+Cooking: Sold frozen, then microwaved or oven-baked
+Shape: Rectangular turnover
+Description: A frozen-food-aisle staple since the early 1980s. Designed to be eaten by hand, which makes it a supermarket relative of the empanada.
+
+---
+Name: Pupusa
+Country: El Salvador
+Region: Nationwide
+Location: 13.6, -89.1
+Dough: Corn masa (sometimes rice flour)
+Filling: Cheese (quesillo), refried beans, chicharron (pork), or a mix called revuelta; loroco flower with cheese is a favorite
+Cooking: Griddled on a comal
+Shape: Thick round disc, about 12 cm across
+Description: El Salvador's national dish, served with curtido (pickled cabbage slaw) and a thin tomato salsa. El Salvador marks National Pupusa Day on the second Sunday of November.
+
+---
+Name: Pupusa
+Country: Guatemala
+Region: Eastern Guatemala and Guatemala City
+Location: 14.3, -89.9
+Dough: Corn masa
+Filling: Cheese, refried beans or chicharron
+Cooking: Griddled on a comal
+Shape: Thick round disc, about 12 cm across
+Description: Salvadoran in origin and most common in eastern Guatemala near the border and in the capital's street stalls. Served with curtido and salsa.
+
+---
+Name: Spanakopita
+Country: Greece
+Region: Nationwide
+Dough: Layered phyllo pastry brushed with olive oil or butter
+Filling: Spinach with feta, onion or scallion, dill and egg
+Cooking: Baked
+Shape: Large pan pie cut into squares, or individual triangles (spanakopitakia)
+Description: A savory pie eaten at home, in bakeries and at celebrations. The name comes from spanaki, "spinach".
+
+---
+Name: Knish
+Country: Ukraine
+Region: Eastern Europe
+Dough: Potato dough, or a thin unleavened wheat dough
+Filling: Mashed potato with onion, kasha (buckwheat), meat or cheese
+Cooking: Baked, sometimes fried
+Shape: Round or square parcel with a pinched or open top
+Description: An Ashkenazi Jewish pastry from Eastern Europe. Immigrants brought it to the United States, where it became a New York deli classic.
+
+---
+Name: Jamaican Patty
+Country: Jamaica
+Region: Nationwide
+Dough: Flaky shortcrust, golden from turmeric
+Filling: Spiced ground beef with Scotch bonnet pepper and thyme; chicken, vegetable and cheese versions too
+Cooking: Baked
+Shape: Crimped half-moon, palm-sized
+Description: Shaped by British pasties and Indian spices. Often eaten tucked into coco bread as a sandwich.
+
+---
+Name: Arancini
+Country: Italy
+Region: Sicily (arancini in Catania, arancine in Palermo)
+Location: 37.5, 15.1
+Dough: No dough: saffron rice coated in breadcrumbs
+Filling: Meat ragu with peas and mozzarella, or butter, ham and cheese
+Cooking: Deep-fried
+Shape: Cone-shaped in Catania, round in Palermo, about the size of a fist
+Description: The name means "little oranges". A Sicilian street food, and a close cousin of the filled pockets on this map.
+
+---
+Name: Scaccia
+Country: Italy
+Region: Ragusa and Modica, Sicily
+Location: 36.9, 14.7
+Dough: Thin yeasted durum-wheat dough, rolled out and folded
+Filling: Tomato sauce with local cheese; spinach, eggplant, onion and ricotta versions exist
+Cooking: Baked
+Shape: Flat rolled or folded rectangle of many layers, sliced to serve
+Description: A folded, layered Sicilian pie from the southeast of the island, sold by the slice in bakeries.
